@@ -21,10 +21,15 @@ public:
   ~SwishMasterParabola() = default; 
 
   bool setup();
+  // clear data points
   void clear();
+  // add a new point to the buffer
   void update(float x, float _y);
+  // return calculated parabola parameters 
   Parabola fit();
+  // return angle of entry
   float angle(Parabola p);
+  // return maximum height
   float maxHeight();
   
 private:

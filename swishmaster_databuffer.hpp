@@ -26,10 +26,15 @@ public:
   ~SwishMasterDataBuffer() = default; 
 
   bool setup();
+  // clear all samples in the buffer
   void clear();
+  // store a sample for the given sensor (0 or 1)
   void update(int sensor, long _y);
+  // no more samples, apply corrections
   void done();
+  // return number of samples in the final buffer
   int numSamples();
+  // return the sample at the given index
   Point getSample(int index);
   
 private:
